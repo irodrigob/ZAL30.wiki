@@ -36,9 +36,13 @@ Funcionalidad inicial / Initial functionality:
 
 # Programa configuración / Configuration program
 
+El programa de configuración es el ZAL30_MAIN_CONF que tiene asociada la transacción ZAL30_MAIN_CONF / The configuration program is the ZAL30_MAIN_CONF associated with the transaction ZAL30_MAIN_CONF
+
 Cuando se accede al programa habrá que introducir la vista que se quiere configurar. En caso de no existir se podrá crear con el botón ![Create button](https://github.com/irodrigob/ZAL30/blob/master/docs/create_button.png). Una vez creado nos aparecerá lo siguiente: / When accessing the program, the view to be configured must be entered. If it does not exist, it can be created with the button. Once created, the following will appear:
 
 ![Configuracion main screen](https://github.com/irodrigob/ZAL30/blob/master/docs/configuracion_screen_main.png)
+
+## Opciones del programa 
 
 En la parte inferior de la vista tenemos las opciones de la vista: / At the bottom of the view we have the options of the view:
 
@@ -59,3 +63,5 @@ Las opciones son: / The options are:
 * Auto adjust --> Si hay algún cambio en los campos de la tabla se ajustará de manera automática / If there is any change in the fields of the table it will be adjusted automatically
 * Text table --> Nombre de la tabla de texto asociada a la tabla introducida. / Name of the text table associated with the table entered.
 * Exit class --> Clase que se llamará para las exit del programa ZAL30_MAIN_VIEW. La clase debe de tener la interface ZIF_AL30_EXIT_CLASS configurada. / Class to be called for the ZAL30_MAIN_VIEW program exits. The class must have the ZIF_AL30_EXIT_CLASS interface configured.
+
+A continuación están la configuración de los campos
