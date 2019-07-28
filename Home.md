@@ -25,8 +25,13 @@ Funcionalidad inicial / Initial functionality:
 * Permite que la tabla se autoajuste cuando se añaden/modifiquen/quiten campos nuevos. De esta manera se evitar realizar el ajuste en el programa de configuración
 * Allows the table to adjust itself when new fields are added / modified / removed. This avoids making the adjustment in the configuration program.
 * Bloquea la tabla para evitar que dos usuario la modifiquen a la vez / Lock the table to prevent two users from modifying it at the same time 
+* Permite exit a medida indicando informando de la clase que se llamará. La clase introducida debe de tener la exit ZIF_AL30_EXIT_CLASS informada. / Allows custom exit indicating the class to be called. The class entered must have the exit ZIF_AL30_EXIT_CLASS informed.
 * Los atributos que se pueden modificar a nivel de campo son:
   * Permite poner textos individuales a los campo o usuarios o que se tomen del diccionario / Allows you to put individual texts to the fields or users or to be taken from the dictionary
-
+  * El campo mandante se muestra como campo "técnico" para que no se muestre. / The sending field is shown as a "technical" field so that it is not displayed.
+  * Permite indicar que un campo es obligatorio / It allows to indicate that a field is mandatory
+  * Permite indicar que un campo no se muestre pero estar visible en el pool del ALV / It allows to indicate that a field is not displayed but to be visible in the ALV pool
+  * Los campos booleanos se detectan como de tipo de chekcbox, aunque es posible cambiarlo.
+  * Boolean fields are detected as chekcbox type, although it is possible to change it.
 
 
