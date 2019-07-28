@@ -64,4 +64,16 @@ Las opciones son: / The options are:
 * Text table --> Nombre de la tabla de texto asociada a la tabla introducida. / Name of the text table associated with the table entered.
 * Exit class --> Clase que se llamará para las exit del programa ZAL30_MAIN_VIEW. La clase debe de tener la interface ZIF_AL30_EXIT_CLASS configurada. / Class to be called for the ZAL30_MAIN_VIEW program exits. The class must have the ZIF_AL30_EXIT_CLASS interface configured.
 
-A continuación están la configuración de los campos
+A continuación están la configuración de los campos: / Below are the field settings:
+
+![Field information](https://github.com/irodrigob/ZAL30/blob/master/docs/field_information.png)
+
+Encima de las pestañas están las siguientes opciones: / Above the tabs are the following options:
+
+* !(https://github.com/irodrigob/ZAL30/blob/master/docs/verify_tables_changes.png) --> Verifica si los campos configurados y los de la tabla (más tabla de texto) son iguales. / Check if the configured fields and those of the table (more text table) are the same.
+* !(https://github.com/irodrigob/ZAL30/blob/master/docs/syncro_fields.png) --> Sincroniza los campos del diccionario con los de la tabla (más tabla de texto). La configuración de los campos que no cambian se mantiene. / Synchronize the dictionary fields with those in the table (more text table). The configuration of the fields that do not change is maintained.
+* !(https://github.com/irodrigob/ZAL30/blob/master/docs/conf_change_lang.png) --> Permite cambiar el idioma( se muestra solo los idiomas configurados en el sistema) de los textos de los campos. / Allows you to change the language (only the languages configured in the system are displayed) of the field texts.
+
+
+
+
