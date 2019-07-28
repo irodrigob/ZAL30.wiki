@@ -4,7 +4,7 @@ Desde siempre el mantenimiento de tablas se ha realizado mediante la transacció
 
 Y un día que empece a crear "algo" que permitiera mantener cualquier tipo de tabla pero añadiendo más funcionalidad de la que ofrece la SM30, pero usando ALV. / And there was a day that I started to create "something" that would allow to maintain any type of table but adding more functionality than the SM30 offers, but using ALV. 
 
-La solución consta de dos programa que son / The solution consists of two programs that are:
+La solución consta de dos programa que son: / The solution consists of two programs that are:
 
 * Report ZAL30_MAIN_CONF --> Permite crear la "vista" de una tabla/vista existente que permita actualizar datos. Es como crear la vista de actualización de la SM30. Create the "view" of an existing table / view that allows updating data. It's like creating the update view of the SM30.
 
@@ -34,4 +34,28 @@ Funcionalidad inicial / Initial functionality:
   * Los campos booleanos se detectan como de tipo de chekcbox, aunque es posible cambiarlo.
   * Boolean fields are detected as chekcbox type, although it is possible to change it.
 
+# Programa configuración / Configuration program
 
+Cuando se accede al programa habrá que introducir la vista que se quiere configurar. En caso de no existir se podrá crear con el botón ![Create button](https://github.com/irodrigob/ZAL30/blob/master/docs/create_button.png). Una vez creado nos aparecerá lo siguiente: / When accessing the program, the view to be configured must be entered. If it does not exist, it can be created with the button. Once created, the following will appear:
+
+![Configuracion main screen](https://github.com/irodrigob/ZAL30/blob/master/docs/configuracion_screen_main.png)
+
+En la parte inferior de la vista tenemos las opciones de la vista: / At the bottom of the view we have the options of the view:
+
+![Toolbar View](https://github.com/irodrigob/ZAL30/blob/master/docs/toolbar_view.png)
+
+Con estos botones se podrá transportar, borrar o cambiar de vista. / With these buttons you can transport, delete or change views.
+
+Below are the view options:
+
+![Options View](https://github.com/irodrigob/ZAL30/blob/master/docs/options_view.png)
+
+Las opciones son: / The options are:
+
+* Content transport -> Si el sistema lo permite pedirá orden de transporte cuando se modifiquen los datos. / If the system allows it, it will ask for a transport order when the data is modified.
+* Change Log --> Guarda las modificaciones realizadas en la tabla ZAL30_T_CHNG_LOG / Save the changes made to the ZAL30_T_CHNG_LOG table
+* SAP Auth. Check --> Comprueba con los objetos de autorización estándar si se tiene autorización a la tabla / Check with the standard authorization objects if the table is authorized
+* User Auth --> Verificará en la tabla ZAL30_T_USR_AUTH (que se puede mantener directamente con el programa ZAL30_MAIN_VIEW, sin necesidad de crear la configurar previa) que tipo de acceso tiene un usuario a la tabla. / You will verify in the ZAL30_T_USR_AUTH table (which can be maintained directly with the ZAL30_MAIN_VIEW program, without having to create the previous configuration) what type of access a user has to the table.
+* Auto adjust --> Si hay algún cambio en los campos de la tabla se ajustará de manera automática / If there is any change in the fields of the table it will be adjusted automatically
+* Text table --> Nombre de la tabla de texto asociada a la tabla introducida. / Name of the text table associated with the table entered.
+* Exit class --> Clase que se llamará para las exit del programa ZAL30_MAIN_VIEW. La clase debe de tener la interface ZIF_AL30_EXIT_CLASS configurada. / Class to be called for the ZAL30_MAIN_VIEW program exits. The class must have the ZIF_AL30_EXIT_CLASS interface configured.
