@@ -8,7 +8,7 @@ La solución consta de dos programa que son: / The solution consists of two prog
 
 * Report [ZAL30_MAIN_CONF](https://github.com/irodrigob/ZAL30/wiki/ZAL30_MAIN_CONF) -> Permite crear la "vista" de una tabla/vista existente que permita actualizar datos. Es como crear la vista de actualización de la SM30. En la página dedica al programa se puede consultar más en detalle su funcionamiento / Create the "view" of an existing table / view that allows updating data. It's like creating the update view of the SM30. / In the page dedicated to the program you can consult more in detail its operation
 
-* Report ZAL30_MAIN_VIEW -> Con la vista creada en el programa anterior muestra un ALV con los datos a mantener. / With the view created in the previous program it shows an ALV with the data to keep.
+* Report [ZAL30_MAIN_VIEW](https://github.com/irodrigob/ZAL30/wiki/ZAL30_MAIN_VIEW)-> Con la vista creada en el programa anterior muestra un ALV con los datos a mantener. / With the view created in the previous program it shows an ALV with the data to keep.
 
 # Funcionalidad
 
