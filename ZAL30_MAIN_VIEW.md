@@ -20,3 +20,11 @@ El funcionamiento es muy simple: / The operation is very simple:
 * Para grabar hay que pulsar sobre el botón ![Maintenance main Screen](https://github.com/irodrigob/ZAL30/blob/master/docs/icon_save_data.png)  / To saved, click on the button: ![Maintenance main Screen ](https://github.com/irodrigob/ZAL30/blob/master/docs/icon_save_data.png)
 * Si a nivel de configuración se ha indicado que se puede transportar las entradas y a nivel de sistema se permite aparecerá el siguiente botón ![Transport Entries](https://github.com/irodrigob/ZAL30/blob/master/docs/icon_transport_entries.png), para transportar las entradas seleccionadas / If at the configuration level it has been indicated that the inputs can be transported and at the system level it is allowed the following button will appear ![Transport Entries](https://github.com/irodrigob/ZAL30/blob/master/docs/icon_transport_entries.png), to transport the selected entries
 * Si el botón de transportar aparece, cuando se grabe los datos se pedirá en que orden se quiere guardar los cambios. / If the transport button appears, when the data is recorded, it will be requested in which order you want to save the changes.
+
+## Crear transacciones para mantener las vistas / Create transactions to maintain views
+
+Si se quiere que una transacción permita mantener directamente una tabla sin necesidad de pasar el programa es tan sencillo como crear una transacción de parámetros e informar lo siguiente: / If you want a transaction to directly maintain a table without having to pass the program, it is as simple as creating a parameter transaction and reporting the following:
+
+![Launcher transaction](https://github.com/irodrigob/ZAL30/blob/master/docs/launcher_transaction.png)  
+
+Donde <table name> habrá que informar la tabla a la que se quiere llamar. / Where <table name> you must inform the table you want to call.
