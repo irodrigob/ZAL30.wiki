@@ -27,4 +27,4 @@ Si se quiere que una transacción permita mantener directamente una tabla sin ne
 
 ![Launcher transaction](https://github.com/irodrigob/ZAL30/blob/master/docs/launcher_transaction.png)  
 
-Donde <table name> habrá que informar la tabla a la que se quiere llamar. / Where <table name> you must inform the table you want to call.
+Donde `<table name>` habrá que informar la tabla a la que se quiere llamar. / Where <table name> you must inform the table you want to call.
