@@ -36,7 +36,7 @@ Funcionalidad inicial / Initial functionality:
 
 # Exit del programa
 
-Las exit configuradas en la interface ZIF_AL30_EXIT_CLASS son las siguientes: / The exits configured in the ZIF_AL30_EXIT_CLASS interface are the following:
+El programa ZAL30_MAIN_VIEW tiene una serie de exit configuradas que permiten alterar el comportamiento del proceso en determinados sitios. Las exit están definidas en la interface ZIF_AL30_EXIT_CLASS y son las siguientes: / The ZAL30_MAIN_VIEW program has a series of configured outputs that allow altering the behavior of the process in certain sites. The outputs are defined in the ZIF_AL30_EXIT_CLASS interface and are as follows:
 
 * EXIT_BEFORE_READ_DATA -> Entra una vez leídos los datos de la tabla. Los datos pueden ser modificados / Enter once the data in the table is read. The data can be modified.
 * EXIT_AFTER_SAVE_DATA -> Entra después de grabar e informa los registros modificados, borrados y si la grabación ha ido bien. Los datos no pueden ser modificados. / Enter after recording and report the modified, deleted records and if the recording went well. The data cannot be modified.
