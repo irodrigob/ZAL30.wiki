@@ -33,3 +33,7 @@ Funcionalidad inicial / Initial functionality:
   * Permite indicar que un campo no se muestre pero estar visible en el pool del ALV / It allows to indicate that a field is not displayed but to be visible in the ALV pool
   * Los campos booleanos se detectan como de tipo de chekcbox, aunque es posible cambiarlo.
   * Boolean fields are detected as chekcbox type, although it is possible to change it.
+
+# Dependencias
+
+ZAL30 necesita la clase ZCL_CA_DYNAMIC_TABLES que se puede descargar [aquí](https://github.com/irodrigob/utilities/tree/master/src/itab) / ZAL30 needs the ZCL_CA_DYNAMIC_TABLES class that can be downloaded [here](https://github.com/irodrigob/utilities/tree/master/src/itab)
