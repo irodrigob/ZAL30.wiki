@@ -66,3 +66,9 @@ Los campos de la pestaña de textos son los siguientes: / The text tab fields ar
 * Heading -> Texto cabecera / Heading Text
 
 Los textos solo se pueden modificar si el origen de los textos es manual. / The texts can only be modified if the origin of the texts is manual.
+
+# User authorizations
+
+Las autorizaciones por usuario no sustituye a las autorizaciones estándar de SAP (opción configurable del programa), sino que las complementa. Actualmente se puede definir tres tipos de acceso a nivel de usuario: acceso completo, solo lectura o sin acceso. Si una tabla tiene activado tanto las autorizaciones de SAP como las de usuario, el programa usará la más restrictiva de ambas. La tabla que guarda las autorizaciones por usuario es la ZAL30_T_USR_AUTH  y se puede llamar directamente desde el programa ZAL30_MAIN_VIEW sin necesidad de configuración previa. / Authorizations per user does not replace standard SAP authorizations (program configurable option), but rather complements them. Currently, three types of user-level access can be defined: full access, read only or no access. If a table has both SAP and user authorizations activated, the program will use the most restrictive of both. The table that saves the authorizations per user is the ZAL30_T_USR_AUTH and can be called directly from the ZAL30_MAIN_VIEW program without the need for prior configuration.
+
+La tabla ZAL30_T_USR_AUTH es muy simple y tiene solo 3 campos: Nombre de la tabla, usuario y nivel de acceso. Si una tabla tiene activado la opción de autorización por usuario y el usuario no esta definido en la tabla no tendrá permiso para ver sus datos. / The ZAL30_T_USR_AUTH table is very simple and has only 3 fields: Table name, user and access level. If a table has activated the authorization option per user and the user is not defined in the table, he will not have permission to view his data.
