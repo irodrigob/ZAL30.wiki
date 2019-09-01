@@ -10,6 +10,10 @@ La solución consta de dos programa que son: / The solution consists of two prog
 
 * Report [ZAL30_MAIN_VIEW](https://github.com/irodrigob/ZAL30/wiki/ZAL30_MAIN_VIEW)-> Con la vista creada en el programa anterior muestra un ALV con los datos a mantener. / With the view created in the previous program it shows an ALV with the data to keep.
 
+# Prerequisitos / Prerequisites
+
+Versión ABAP 7.4 o superior / ABAP 7.4 or higher
+
 # Funcionalidad
 
 En este apartado se irá poniendo la funcionalidad que se vaya incluyendo. / In this section the functionality that is included will be added.
