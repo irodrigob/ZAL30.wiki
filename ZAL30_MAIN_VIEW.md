@@ -4,7 +4,7 @@ El programa de mantenimiento es el ZAL30_MAIN_VIEW que tiene asociada la transac
 
 La pantalla principal es la siguiente / The main screen is the next:
 
-![Maintenance main Screen ](https://github.com/irodrigob/ZAL30/blob/master/docs/maintenance_main_screen.png)
+![Maintenance main screen](https://github.com/irodrigob/ZAL30/blob/master/docs/maintenance_main_screen.png)
 
 Se introduce el nombre de la vista configurada y se ejecuta(F8) / The name of the configured view is entered and executed (F8).
 
