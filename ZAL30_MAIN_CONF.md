@@ -52,6 +52,7 @@ Source of Text -> Origen del texto del campo: Diccionario o Manual / Origin of f
 * Field lang. of texttable -> Indica si es el campo idioma de la tabla de texto. Este campo no se mostrará en el ALV pero se rellenaré de manera automática. / Indicates if it is the language field of the text table. This field will not be displayed in the ALV but it will be filled in automatically.
 * Checkbox field -> El campo se mostrará como un checkbox. En campo los campo booleanos se marcará automáticamente. / The field will be displayed as a checkbox. In the field the Boolean fields will be automatically marked.
 * Key -> Campo clave / Key field
+* Sel. Screen -> Indica si se mostrará en la pantalla de selección del programa ZAL30_MAIN_VIEW / Indicates whether it will be shown on the ZAL30_MAIN_VIEW program selection screen
 
 ### Campos de texto / Text fields
 
