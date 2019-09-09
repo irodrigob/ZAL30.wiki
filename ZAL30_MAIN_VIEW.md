@@ -2,11 +2,13 @@
 
 El programa de mantenimiento es el ZAL30_MAIN_VIEW que tiene asociada la transacción ZAL30_MAIN_VIEW / The maintenance program is the ZAL30_MAIN_VIEW associated with the transaction ZAL30_MAIN_VIEW.
 
-La pantalla principal es simple / The main screen is simple:
+La pantalla principal es la siguiente / The main screen is the next:
 
 ![Maintenance main Screen ](https://github.com/irodrigob/ZAL30/blob/master/docs/maintenance_main_screen.png)
 
-Se introduce el nombre de la vista configurada y se ejecuta(F8) / The name of the configured view is entered and executed (F8)
+Se introduce el nombre de la vista configurada y se ejecuta(F8) / The name of the configured view is entered and executed (F8).
+
+Si la pantalla tiene definido campos de selección se mostrará al pulsar Enter una vez seleccionada la vista. / If the screen has defined selection fields, it will be displayed when you press Enter once the view is selected.
 
 ## Listado / List
 
