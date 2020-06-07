@@ -47,7 +47,7 @@ Funcionalidad añadida / Added functionality:
   * Medium: Texto mediano / Medium text
   * Long: Texto largo / Long text
   * Header: Texto cabecera / Header Text
-  * Auto: Al listado ALV se le pasa todos los campos anteriores y será el ALV que determine cual utilizar. En el caso de al aplicación en UI5 se mostrará el texto de cabecera. / The ALV list is passed all the previous fields and it will be the ALV that determines which one to use. In the case of the application in UI5, the header text will be displayed.
+  * Auto: Al listado ALV se le pasa todos los campos anteriores y será el ALV que determine cual utilizar. Salvo el campo de cabecera(REPTEXT) que se informará el texto más largo de todos ellos. En el caso de al aplicación en UI5 se mostrará el texto de cabecera. / The ALV list is passed all the previous fields and it will be the ALV that determines which one to use. Except for the header field (REPTEXT), the longest text of all of them will be reported. In the case of the application in UI5, the header text will be displayed.
 
 # Dependencias
 
