@@ -40,6 +40,15 @@ Funcionalidad inicial / Initial functionality:
   * Los campos booleanos se detectan como de tipo de chekcbox, aunque es posible cambiarlo.
   * Boolean fields are detected as chekcbox type, although it is possible to change it.
 
+Funcionalidad añadida / Added functionality:
+
+* 07/05/2020. Nuevo selector para seleccionar el texto que se mostrará en la cabecera de la columna en los listados. Los valores posibles son: / New selector to select the text to be displayed in the column header in the listings. Possible values are:
+  * Short: Texto corto / Short text
+  * Medium: Texto mediano / Medium text
+  * Long: Texto largo / Long text
+  * Header: Texto cabecera / Header Text
+  * Auto: Al listado ALV se le pasa todos los campos anteriores y será el ALV que determine cual utilizar. En el caso de al aplicación en UI5 se mostrará el texto de cabecera. / The ALV list is passed all the previous fields and it will be the ALV that determines which one to use. In the case of the application in UI5, the header text will be displayed.
+
 # Dependencias
 
 ZAL30 necesita la clase ZCL_CA_DYNAMIC_TABLES que se puede descargar [aquí](https://github.com/irodrigob/utilities/tree/master/src/itab) / ZAL30 needs the ZCL_CA_DYNAMIC_TABLES class that can be downloaded [here](https://github.com/irodrigob/utilities/tree/master/src/itab)
