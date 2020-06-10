@@ -13,6 +13,6 @@ De esta manera siempre sabremos que línea es errónea en todo momento. / In thi
 
 Si se pulsa sobre el icono del semáforo en rojo vemos los mensajes de errores de la línea: / If you click on the red traffic light icon we see the error messages of the line:
 
-![Action - Row messages](https://github.com/irodrigob/ZAL30/blob/master/docs/![Toolbar View](https://github.com/irodrigob/ZAL30/blob/master/docs/toolbar_view.png))
+![Action - Row messages](https://github.com/irodrigob/ZAL30/blob/master/docs/actions_row_messages.png)
 
 Esto permite simplificar el control de errores en el proceso de grabación. / This simplifies error control in the recording process.
