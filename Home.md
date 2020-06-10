@@ -40,7 +40,8 @@ Funcionalidad inicial / Initial functionality:
   * Los campos booleanos se detectan como de tipo de chekcbox, aunque es posible cambiarlo.
   * Boolean fields are detected as chekcbox type, although it is possible to change it.
 
-Funcionalidad añadida / Added functionality:
+[Funcionalidad añadida / Added functionality](https://github.com/irodrigob/ZAL30/wiki/Improvements)
+
 
 * 07/05/2020. Nuevo selector para seleccionar el texto que se mostrará en la cabecera de la columna en los listados. Los valores posibles son: / New selector to select the text to be displayed in the column header in the listings. Possible values are:
   * Short: Texto corto / Short text
