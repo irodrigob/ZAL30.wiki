@@ -16,7 +16,7 @@ Versión ABAP 7.4 o superior / ABAP 7.4 or higher
 
 Tiene que estar instalada la clase ZCL_CA_DYNAMIC_TABLES que esta en este [repositorio](https://github.com/irodrigob/utilities/tree/master/src/itab) / The ZCL_CA_DYNAMIC_TABLES class that is in this [repository](https://github.com/irodrigob/utilities/tree/master/src/itab) must be installed
 
-# Funcionalidad
+# Funcionalidad / Functionality
 
 En este apartado se irá poniendo la funcionalidad que se vaya incluyendo. / In this section the functionality that is included will be added.
 
