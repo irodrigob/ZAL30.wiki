@@ -1,4 +1,5 @@
-* 10/06/2020. Cuando se produce un error en la línea el ALV muestra un error, pero ahora esa línea se marca como errónea: / When an error occurs on the line the ALV shows an error, but now that line is marked as wrong
+## 10/06/2020
+* Cuando se produce un error en la línea el ALV muestra un error, pero ahora esa línea se marca como errónea: / When an error occurs on the line the ALV shows an error, but now that line is marked as wrong
 
 ![Actions - Row error](https://github.com/irodrigob/ZAL30/blob/master/docs/actions_row_error.png)
 
@@ -10,7 +11,8 @@ Si se pulsa sobre el icono del semáforo en rojo vemos los mensajes de errores d
 
 Esto permite simplificar el control de errores en el proceso de grabación. / This simplifies error control in the recording process.
 
-* 07/05/2020. Nuevo selector para seleccionar el texto que se mostrará en la cabecera de la columna en los listados. Los valores posibles son: / New selector to select the text to be displayed in the column header in the listings. Possible values are:
+## 07/05/2020
+* Nuevo selector para seleccionar el texto que se mostrará en la cabecera de la columna en los listados. Los valores posibles son: / New selector to select the text to be displayed in the column header in the listings. Possible values are:
   * Short: Texto corto / Short text
   * Medium: Texto mediano / Medium text
   * Long: Texto largo / Long text
